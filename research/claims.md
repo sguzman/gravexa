@@ -17,5 +17,7 @@
 | K09 | Uniform autonomous scalar differential-algebraic relation of order at most 11 for a fixed relative-position component, at most 9 for squared distances | Derived by rotational invariant function fields; independent proof review pending |
 | K10 | Bounded autonomous nonlinear jet-polynomial ansätze excluded for two rational fixtures | Exact modular full-rank computation; independent implementation pending |
 
+| K11 | The uniform autonomous differential order bounds 11 and 9 are sharp for mass tuples (1,2,3) and (1,1,1), G=1; also for generic positive masses | Draft proof via exact modular nonzero Jacobian minors; independent verification pending |
+
 ## Literature audit queue (M01)
 Verify primary sources and exact hypotheses for Bruns' algebraic integrals, Poincare's nonintegrability, Sundman's 1912 series and regularized time, modern differential Galois obstructions, Taylor integrators, B-series and elementary differentials, complex-time singularities, and central configurations. Record exact bibliographic details, links, theorem statements and distinctions from the project. No unverified bibliographic citations are asserted here.
