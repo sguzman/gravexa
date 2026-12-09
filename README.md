@@ -14,6 +14,7 @@ On x86_64 Linux with Nix flakes enabled:
 nix develop --command bash scripts/check.sh
 ```
 
-Rust is used for computational experiments; Lean is deferred until a stable mathematical statement warrants formalization. The development shell uses a fixed revision of nix-pilot, not nixpkgs unstable. The existing license remains unchanged.
+Rust is used for computational experiments; Lean formalization has begun for selected algebraic identities; see [formalization report](research/formalization.md). The development shell uses a fixed revision of nix-pilot, not nixpkgs unstable. The existing license remains unchanged.
 
 The initial implementation is a local Taylor coefficient generator, not a global orbit solver. No general closed form has been established.
+
