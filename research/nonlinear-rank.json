@@ -1,0 +1,262 @@
+{
+  "1000003": {
+    "collapse": {
+      "ratio": {
+        "rank": 8,
+        "columns": 14,
+        "rows": 90
+      },
+      "ode": {
+        "rank": 11,
+        "columns": 35,
+        "rows": 87
+      },
+      "algebraic": {
+        "rank": 22,
+        "columns": 30,
+        "rows": 91
+      },
+      "nonlinear2": {
+        "rank": 15,
+        "columns": 21,
+        "rows": 87
+      },
+      "nonlinear3": {
+        "rank": 27,
+        "columns": 56,
+        "rows": 87
+      },
+      "nonlinearHigh": {
+        "rank": 21,
+        "columns": 36,
+        "rows": 85
+      }
+    },
+    "cos": {
+      "ratio": {
+        "rank": 14,
+        "columns": 14,
+        "rows": 90
+      },
+      "ode": {
+        "rank": 14,
+        "columns": 35,
+        "rows": 87
+      },
+      "algebraic": {
+        "rank": 30,
+        "columns": 30,
+        "rows": 91
+      },
+      "nonlinear2": {
+        "rank": 5,
+        "columns": 21,
+        "rows": 87
+      },
+      "nonlinear3": {
+        "rank": 7,
+        "columns": 56,
+        "rows": 87
+      },
+      "nonlinearHigh": {
+        "rank": 5,
+        "columns": 36,
+        "rows": 85
+      }
+    },
+    "triangle": {
+      "ratio": {
+        "rank": 14,
+        "columns": 14,
+        "rows": 90
+      },
+      "ode": {
+        "rank": 35,
+        "columns": 35,
+        "rows": 87
+      },
+      "algebraic": {
+        "rank": 30,
+        "columns": 30,
+        "rows": 91
+      },
+      "nonlinear2": {
+        "rank": 21,
+        "columns": 21,
+        "rows": 87
+      },
+      "nonlinear3": {
+        "rank": 56,
+        "columns": 56,
+        "rows": 87
+      },
+      "nonlinearHigh": {
+        "rank": 36,
+        "columns": 36,
+        "rows": 85
+      }
+    },
+    "collinear": {
+      "ratio": {
+        "rank": 14,
+        "columns": 14,
+        "rows": 90
+      },
+      "ode": {
+        "rank": 35,
+        "columns": 35,
+        "rows": 87
+      },
+      "algebraic": {
+        "rank": 30,
+        "columns": 30,
+        "rows": 91
+      },
+      "nonlinear2": {
+        "rank": 21,
+        "columns": 21,
+        "rows": 87
+      },
+      "nonlinear3": {
+        "rank": 56,
+        "columns": 56,
+        "rows": 87
+      },
+      "nonlinearHigh": {
+        "rank": 36,
+        "columns": 36,
+        "rows": 85
+      }
+    }
+  },
+  "1000033": {
+    "collapse": {
+      "ratio": {
+        "rank": 8,
+        "columns": 14,
+        "rows": 90
+      },
+      "ode": {
+        "rank": 11,
+        "columns": 35,
+        "rows": 87
+      },
+      "algebraic": {
+        "rank": 22,
+        "columns": 30,
+        "rows": 91
+      },
+      "nonlinear2": {
+        "rank": 15,
+        "columns": 21,
+        "rows": 87
+      },
+      "nonlinear3": {
+        "rank": 27,
+        "columns": 56,
+        "rows": 87
+      },
+      "nonlinearHigh": {
+        "rank": 21,
+        "columns": 36,
+        "rows": 85
+      }
+    },
+    "cos": {
+      "ratio": {
+        "rank": 14,
+        "columns": 14,
+        "rows": 90
+      },
+      "ode": {
+        "rank": 14,
+        "columns": 35,
+        "rows": 87
+      },
+      "algebraic": {
+        "rank": 30,
+        "columns": 30,
+        "rows": 91
+      },
+      "nonlinear2": {
+        "rank": 5,
+        "columns": 21,
+        "rows": 87
+      },
+      "nonlinear3": {
+        "rank": 7,
+        "columns": 56,
+        "rows": 87
+      },
+      "nonlinearHigh": {
+        "rank": 5,
+        "columns": 36,
+        "rows": 85
+      }
+    },
+    "triangle": {
+      "ratio": {
+        "rank": 14,
+        "columns": 14,
+        "rows": 90
+      },
+      "ode": {
+        "rank": 35,
+        "columns": 35,
+        "rows": 87
+      },
+      "algebraic": {
+        "rank": 30,
+        "columns": 30,
+        "rows": 91
+      },
+      "nonlinear2": {
+        "rank": 21,
+        "columns": 21,
+        "rows": 87
+      },
+      "nonlinear3": {
+        "rank": 56,
+        "columns": 56,
+        "rows": 87
+      },
+      "nonlinearHigh": {
+        "rank": 36,
+        "columns": 36,
+        "rows": 85
+      }
+    },
+    "collinear": {
+      "ratio": {
+        "rank": 14,
+        "columns": 14,
+        "rows": 90
+      },
+      "ode": {
+        "rank": 35,
+        "columns": 35,
+        "rows": 87
+      },
+      "algebraic": {
+        "rank": 30,
+        "columns": 30,
+        "rows": 91
+      },
+      "nonlinear2": {
+        "rank": 21,
+        "columns": 21,
+        "rows": 87
+      },
+      "nonlinear3": {
+        "rank": 56,
+        "columns": 56,
+        "rows": 87
+      },
+      "nonlinearHigh": {
+        "rank": 36,
+        "columns": 36,
+        "rows": 85
+      }
+    }
+  }
+}
