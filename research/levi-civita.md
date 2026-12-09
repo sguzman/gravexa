@@ -1,0 +1,15 @@
+# M10: Planar isolated binary collision
+
+Use planar Jacobi coordinates x,y from jacobi.md and canonical momenta p_x,p_y. Write mu=m1*m2/(m1+m2), nu=(m1+m2)*m3/(m1+m2+m3), k=G*m1*m2. In the center-of-mass frame the Hamiltonian is H=|p_x|²/(2mu)+|p_y|²/(2nu)-k/|x|+U(x,y), where U=-G*m1*m3/|y+w*x|-G*m2*m3/|y-u*x| with u=m1/(m1+m2), w=m2/(m1+m2).
+
+Identify planar vectors with complex numbers. Set x=z², P=(D_z x)^T p_x, so |p_x|²=|P|²/(4|z|²) away from z=0. The cotangent lift is canonical there by equality of the canonical one-forms. At fixed physical energy E and with dt/ds=|z|², the regularized Hamiltonian is
+
+K=|P|²/(8mu)-k+|z|²[|p_y|²/(2nu)+U(z²,y)-E].
+
+On K=0 and z!=0 its Hamiltonian vector field is the time-rescaled original vector field (product rule for K=|z|²(H-E)). In real coordinates K is real analytic near z=0 provided y!=0, i.e. the third body is separated. At z=0 on K=0, |P|²=8mu*k>0 and z'=P/(4mu) is nonzero; the regularized Hamiltonian flow crosses the collision set locally and uniquely for specified regularized initial data. t'=|z|² vanishes quadratically along this crossing; physical time is locally cubic to leading order and the binary separation is quadratic in s. This does not extend the original differential equation at collision or prove uniqueness of arbitrary physical collision continuations. Triple collisions, spatial regularization, and global analytic continuation are excluded. This is classical Levi-Civita regularization, not a novelty claim.
+
+## Exact radial control
+For the isolated planar two-body relative equation x''=-gamma*x/|x|³ with gamma=2, choose x(0)=1, x'(0)=-2 (zero relative energy). Then z(s)=1-s, x(s)=z², t(s)=(1-z³)/3 on 0<=s<=1, dt/ds=z². The ordinary solution x(t)=(1-3t)^(2/3) has radius 1/3, whereas regularized x and t terminate at degrees two and three. JS evaluated 101 equally spaced s values, maximum absolute discrepancy between x(s) and ordinary exact solution evaluated at t(s) was 1.91691009853584e-15. This is an isolated two-body control, not a numerical integration of perturbed three-body crossing. The Hamiltonian derivation above covers the local separated-third-body case analytically; independent review and numerical integration pending.
+
+## Bounded-degree lifted trees
+The polynomial lifting of regularization.md has degree at most five, so an elementary differential vanishes whenever any vertex has more than five children. Let T(z) count remaining unordered rooted shapes by size. Its multiset decomposition gives T(z)=z sum_{j=0}^5 [u^j] product_{k>=1}(1-u*z^k)^(-t_k), where t_k=[z^k]T. Formal counting only, not trajectory convergence. Executed integer-valued JS dynamic program through degree 16, counts: 1,1,2,4,9,20,47,112,277,693,1766,4547,11852,31146,82534,220149. Degree 12: 4547 versus 4766 unrestricted shapes, only 4.6% reduction before coordinate-specific sparsity; not competitive with the prior 275 position-admissible shapes in original coordinates on this metric. Different vector fields and per-term costs prevent direct runtime conclusions. No further optimization justified by these counts alone.
