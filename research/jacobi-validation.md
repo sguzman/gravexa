@@ -1,0 +1,3 @@
+# Jacobi recurrence numerical cross-check
+
+On the asymmetric fixture from low-order.md, JavaScript computed the original body-coordinate recurrence and the independent two-vector Jacobi recurrence from jacobi.md through degree 21. At each degree, body coefficients were transformed to Jacobi coordinates and compared with reduced coefficients. Maximum absolute discrepancy 5.551115123125783e-17, below 1e-14. An initial trial had a nonfinite result from summing one surplus coefficient; corrected the temporary JS force convolution to slice inputs through degree n before repeating. Final result finite. No compiled Rust execution or persisted executable Jacobi test yet.
