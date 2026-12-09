@@ -38,6 +38,6 @@ jobs:
       - uses: cachix/install-nix-action@v31
       - name: Resolve pinned development shell
         run: |
-          nix flake lock
-          cat flake.lock
           nix flake metadata --no-write-lock-file
+          nix flake lock
+          git diff --exit-code -- flake.lock

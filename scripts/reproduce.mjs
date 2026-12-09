@@ -12,12 +12,29 @@ const pairs = [
  ["exact-families","exact-families"],["precision-diagnostics","precision-diagnostics"],
  ["resummation","resummation-sweep"]
 ];
+// Only the two binary64-only experiments use numerical tolerances.
+// Exact modular and BigInt datasets retain strict equality.
+function compare(a,b,path="",diffs=[]) {
+ if (typeof a==="number" && typeof b==="number") {
+  const limit=Number.isInteger(b) ? 0 : 5e-13+2e-8*Math.abs(b);
+  if (!Number.isFinite(a)||Math.abs(a-b)>limit) diffs.push({path,actual:a,expected:b,limit});
+ } else if (a && b && typeof a==="object" && typeof b==="object") {
+  if (Array.isArray(a)!==Array.isArray(b)||Object.keys(a).join("|")!==Object.keys(b).join("|")) diffs.push({path,reason:"shape mismatch"});
+  else for(const k of Object.keys(b)) compare(a[k],b[k],path+"/"+k,diffs);
+ } else if (!isDeepStrictEqual(a,b)) diffs.push({path,actual:a,expected:b});
+ return diffs;
+}
 let failed = 0;
 for (const [script, data] of pairs) {
  try {
   const actual = JSON.parse(execFileSync(process.execPath, [`scripts/${script}.mjs`], {cwd:root, encoding:"utf8"}));
   const expected = JSON.parse(readFileSync(`${root}research/${data}.json`, "utf8"));
-  if (!isDeepStrictEqual(actual, expected)) throw Error("dataset mismatch");
+  if (!isDeepStrictEqual(actual, expected)) {
+   if (!["force-gradient","resummation"].includes(script)) throw Error("exact dataset mismatch");
+   const diffs=compare(actual,expected);
+   if(diffs.length) throw Error("numeric mismatches: "+JSON.stringify(diffs.slice(0,12)));
+   console.log("  binary64 tolerance comparison (not exact)");
+  }
   console.log("PASS", script);
  } catch (e) { failed++; console.error("FAIL", script, e.message); }
 }

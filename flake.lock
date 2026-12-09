@@ -1,0 +1,46 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796009367,
+        "narHash": "sha256-gxzydX7Fzv05DYABur5VB/qZtNrj6lEris2qdD2IuaE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "8ffbc60b79e394393670d18a3c9a6b3d72aac6eb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "release-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "pilot": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1796173056,
+        "narHash": "sha256-FYwlafgHpQStlor9JkS836THFsk0DecBZACXLe6ucMU=",
+        "owner": "sguzman",
+        "repo": "nix-pilot",
+        "rev": "e8c527c38d5464ae0e66f64dca7f2c6bf0150924",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sguzman",
+        "repo": "nix-pilot",
+        "rev": "e8c527c38d5464ae0e66f64dca7f2c6bf0150924",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "pilot": "pilot"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

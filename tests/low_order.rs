@@ -42,7 +42,8 @@ fn independent_derivatives_and_momentum() {
                 jerk += g * m[j] * (w[c] / q.powf(1.5) - 3.0 * d[c] * u / q.powf(2.5));
                 snap += g
                     * m[j]
-                    * (b[c] / q.powf(1.5) - 6.0 * w[c] * u / q.powf(2.5)
+                    * (b[c] / q.powf(1.5)
+                        - 6.0 * w[c] * u / q.powf(2.5)
                         - 3.0 * d[c] * z / q.powf(2.5)
                         + 15.0 * d[c] * u * u / q.powf(3.5));
             }
@@ -53,7 +54,14 @@ fn independent_derivatives_and_momentum() {
     }
     for term in &a[2..] {
         for c in 0..3 {
-            assert!(term.iter().zip(m).map(|(r, mass)| mass * r[c]).sum::<f64>().abs() < 1e-14);
+            assert!(
+                term.iter()
+                    .zip(m)
+                    .map(|(r, mass)| mass * r[c])
+                    .sum::<f64>()
+                    .abs()
+                    < 1e-14
+            );
         }
     }
 }
@@ -69,7 +77,11 @@ fn near_two_body_circular_limit() {
             assert!((actual - target).abs() < 1e-10, "degree {n}");
         }
         expected = expected.map(|r| {
-            [-0.5 * r[1] / (n + 1) as f64, 0.5 * r[0] / (n + 1) as f64, 0.0]
+            [
+                -0.5 * r[1] / (n + 1) as f64,
+                0.5 * r[0] / (n + 1) as f64,
+                0.0,
+            ]
         });
     }
 }
