@@ -1,9 +1,7 @@
 # Resumption state
 
-- Project: Gravexa; branch main; research owner: sguzman; delegated repository execution by assistant.
-- Objective: analytical Newtonian three-body trajectories; explicit coefficient dynamics first.
-- Active: C00/M00 and C01/M02–M03. Bootstrap contains derivation and candidate Rust baseline. Literature audit M01 is pending, not verified.
-- Next action: run Nix QA/CI if available; independently derive and test coefficients through at least order 4 (including jerk), compare against circular two-body limit and Lagrange equilateral orbit, document evidence and correct failures. Then pursue M04 via multivariate chain-rule/rooted-tree finite sums, not just renaming recursion.
-- Known limitations: local Taylor series only; f64 baseline, no rigorous truncation bounds, no general closed form, no novel theorem established. Lean not yet initialized. Nix lock and runtime verification pending until tool execution is available.
-- Human action: none for mathematical planning; if remote CI unavailable, batch local verification request instead of repeated manual commands.
-- On resume: inspect main HEAD, this file, ROADMAP and claim ledger; reconcile evidence, do not duplicate completed work.
+- Project Gravexa, main. Objective: explicit analytical Newtonian three-body trajectories, coefficient dynamics first.
+- M00 bootstrap persisted. M02 recurrence derived. M03 partial: independent direct acceleration/jerk/snap derivation and JS numerical comparison passed on asymmetric fixture; Rust integration tests added, not executed. See research/low-order.md. M01 literature audit pending.
+- Next: proceed M04 finite rooted-tree sums and explicit gravitational derivatives; retain M03 compiled Rust/Nix verification as pending and batch QA when needed. M01 audit before novelty claims.
+- Runtime: current sandbox has no cargo or nix. No compiled tests or Nix lock verified. No rigorous global convergence or novel theorem claimed. Lean deferred.
+- Human action: none now; batch local QA if remote execution unavailable. Read ROADMAP.md and claim ledger before work.
