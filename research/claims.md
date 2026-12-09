@@ -9,5 +9,10 @@
 | H01 | Pair labels and rooted-tree/partition combinatorics may yield useful explicit nonrecursive trajectory formulas | Hypothesis, not a result |
 | H02 | Resummation or special functions may produce useful representations | Hypothesis, not a result |
 
+| K05 | Increasing-tree finite coefficient formula and explicit gravity derivatives | Derived; JS comparison through degree 7; standard elementary differential framework |
+| K06 | Shape multiplicity and second-order support pruning | Derived; JS counts through 12 and pruning through 9; Rust execution pending |
+| K07 | Formal Euler product for position-admissible shape counts | Derived; exact integer computation through degree 30 |
+| K08 | Edge-space gravity equation and rank-two interaction matrix | Derived; JS comparison through degree 19; no novelty claimed |
+
 ## Literature audit queue (M01)
 Verify primary sources and exact hypotheses for Bruns' algebraic integrals, Poincare's nonintegrability, Sundman's 1912 series and regularized time, modern differential Galois obstructions, Taylor integrators, B-series and elementary differentials, complex-time singularities, and central configurations. Record exact bibliographic details, links, theorem statements and distinctions from the project. No unverified bibliographic citations are asserted here.
