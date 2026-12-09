@@ -1,0 +1,286 @@
+{
+  "1000003": [
+    {
+      "coord": 0,
+      "n": 1,
+      "nonzeroWords": 1,
+      "derivative": 1,
+      "expected": 1
+    },
+    {
+      "coord": 0,
+      "n": 2,
+      "nonzeroWords": 1,
+      "derivative": 956669,
+      "expected": 956669
+    },
+    {
+      "coord": 0,
+      "n": 3,
+      "nonzeroWords": 1,
+      "derivative": 654892,
+      "expected": 654892
+    },
+    {
+      "coord": 0,
+      "n": 4,
+      "nonzeroWords": 2,
+      "derivative": 17573,
+      "expected": 17573
+    },
+    {
+      "coord": 0,
+      "n": 5,
+      "nonzeroWords": 3,
+      "derivative": 385941,
+      "expected": 385941
+    },
+    {
+      "coord": 0,
+      "n": 6,
+      "nonzeroWords": 6,
+      "derivative": 215924,
+      "expected": 215924
+    },
+    {
+      "coord": 0,
+      "n": 7,
+      "nonzeroWords": 10,
+      "derivative": 474170,
+      "expected": 474170
+    },
+    {
+      "coord": 0,
+      "n": 8,
+      "nonzeroWords": 20,
+      "derivative": 770656,
+      "expected": 770656
+    },
+    {
+      "coord": 0,
+      "n": 9,
+      "nonzeroWords": 35,
+      "derivative": 229954,
+      "expected": 229954
+    },
+    {
+      "coord": 0,
+      "n": 10,
+      "nonzeroWords": 70,
+      "derivative": 825639,
+      "expected": 825639
+    },
+    {
+      "coord": 1,
+      "n": 1,
+      "nonzeroWords": 1,
+      "derivative": 1000002,
+      "expected": 1000002
+    },
+    {
+      "coord": 1,
+      "n": 2,
+      "nonzeroWords": 1,
+      "derivative": 775557,
+      "expected": 775557
+    },
+    {
+      "coord": 1,
+      "n": 3,
+      "nonzeroWords": 1,
+      "derivative": 262075,
+      "expected": 262075
+    },
+    {
+      "coord": 1,
+      "n": 4,
+      "nonzeroWords": 2,
+      "derivative": 47936,
+      "expected": 47936
+    },
+    {
+      "coord": 1,
+      "n": 5,
+      "nonzeroWords": 3,
+      "derivative": 283938,
+      "expected": 283938
+    },
+    {
+      "coord": 1,
+      "n": 6,
+      "nonzeroWords": 6,
+      "derivative": 826320,
+      "expected": 826320
+    },
+    {
+      "coord": 1,
+      "n": 7,
+      "nonzeroWords": 10,
+      "derivative": 420996,
+      "expected": 420996
+    },
+    {
+      "coord": 1,
+      "n": 8,
+      "nonzeroWords": 20,
+      "derivative": 690254,
+      "expected": 690254
+    },
+    {
+      "coord": 1,
+      "n": 9,
+      "nonzeroWords": 35,
+      "derivative": 872436,
+      "expected": 872436
+    },
+    {
+      "coord": 1,
+      "n": 10,
+      "nonzeroWords": 70,
+      "derivative": 776466,
+      "expected": 776466
+    }
+  ],
+  "1000033": [
+    {
+      "coord": 0,
+      "n": 1,
+      "nonzeroWords": 1,
+      "derivative": 1,
+      "expected": 1
+    },
+    {
+      "coord": 0,
+      "n": 2,
+      "nonzeroWords": 1,
+      "derivative": 56668,
+      "expected": 56668
+    },
+    {
+      "coord": 0,
+      "n": 3,
+      "nonzeroWords": 1,
+      "derivative": 928254,
+      "expected": 928254
+    },
+    {
+      "coord": 0,
+      "n": 4,
+      "nonzeroWords": 2,
+      "derivative": 687366,
+      "expected": 687366
+    },
+    {
+      "coord": 0,
+      "n": 5,
+      "nonzeroWords": 3,
+      "derivative": 319802,
+      "expected": 319802
+    },
+    {
+      "coord": 0,
+      "n": 6,
+      "nonzeroWords": 6,
+      "derivative": 917928,
+      "expected": 917928
+    },
+    {
+      "coord": 0,
+      "n": 7,
+      "nonzeroWords": 10,
+      "derivative": 183650,
+      "expected": 183650
+    },
+    {
+      "coord": 0,
+      "n": 8,
+      "nonzeroWords": 20,
+      "derivative": 190792,
+      "expected": 190792
+    },
+    {
+      "coord": 0,
+      "n": 9,
+      "nonzeroWords": 35,
+      "derivative": 809640,
+      "expected": 809640
+    },
+    {
+      "coord": 0,
+      "n": 10,
+      "nonzeroWords": 70,
+      "derivative": 153956,
+      "expected": 153956
+    },
+    {
+      "coord": 1,
+      "n": 1,
+      "nonzeroWords": 1,
+      "derivative": 1000032,
+      "expected": 1000032
+    },
+    {
+      "coord": 1,
+      "n": 2,
+      "nonzeroWords": 1,
+      "derivative": 908918,
+      "expected": 908918
+    },
+    {
+      "coord": 1,
+      "n": 3,
+      "nonzeroWords": 1,
+      "derivative": 293195,
+      "expected": 293195
+    },
+    {
+      "coord": 1,
+      "n": 4,
+      "nonzeroWords": 2,
+      "derivative": 516906,
+      "expected": 516906
+    },
+    {
+      "coord": 1,
+      "n": 5,
+      "nonzeroWords": 3,
+      "derivative": 987562,
+      "expected": 987562
+    },
+    {
+      "coord": 1,
+      "n": 6,
+      "nonzeroWords": 6,
+      "derivative": 710617,
+      "expected": 710617
+    },
+    {
+      "coord": 1,
+      "n": 7,
+      "nonzeroWords": 10,
+      "derivative": 959007,
+      "expected": 959007
+    },
+    {
+      "coord": 1,
+      "n": 8,
+      "nonzeroWords": 20,
+      "derivative": 543948,
+      "expected": 543948
+    },
+    {
+      "coord": 1,
+      "n": 9,
+      "nonzeroWords": 35,
+      "derivative": 299789,
+      "expected": 299789
+    },
+    {
+      "coord": 1,
+      "n": 10,
+      "nonzeroWords": 70,
+      "derivative": 807223,
+      "expected": 807223
+    }
+  ]
+}
