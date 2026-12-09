@@ -1,0 +1,86 @@
+[
+  {
+    "name": "triangle",
+    "prime": "1000003",
+    "kind": "coordinateMatrix",
+    "entries": 132,
+    "det": 898894
+  },
+  {
+    "name": "triangle",
+    "prime": "1000003",
+    "kind": "squaredMatrix",
+    "entries": 108,
+    "det": 160709
+  },
+  {
+    "name": "triangle",
+    "prime": "1000033",
+    "kind": "coordinateMatrix",
+    "entries": 132,
+    "det": 233652
+  },
+  {
+    "name": "triangle",
+    "prime": "1000033",
+    "kind": "squaredMatrix",
+    "entries": 108,
+    "det": 259449
+  },
+  {
+    "name": "equalMassTriangle",
+    "prime": "1000003",
+    "kind": "coordinateMatrix",
+    "entries": 132,
+    "det": 886440
+  },
+  {
+    "name": "equalMassTriangle",
+    "prime": "1000003",
+    "kind": "squaredMatrix",
+    "entries": 108,
+    "det": 243570
+  },
+  {
+    "name": "equalMassTriangle",
+    "prime": "1000033",
+    "kind": "coordinateMatrix",
+    "entries": 132,
+    "det": 108380
+  },
+  {
+    "name": "equalMassTriangle",
+    "prime": "1000033",
+    "kind": "squaredMatrix",
+    "entries": 108,
+    "det": 964370
+  },
+  {
+    "name": "secondTriangle",
+    "prime": "1000003",
+    "kind": "coordinateMatrix",
+    "entries": 132,
+    "det": 728678
+  },
+  {
+    "name": "secondTriangle",
+    "prime": "1000003",
+    "kind": "squaredMatrix",
+    "entries": 108,
+    "det": 844776
+  },
+  {
+    "name": "secondTriangle",
+    "prime": "1000033",
+    "kind": "coordinateMatrix",
+    "entries": 132,
+    "det": 227649
+  },
+  {
+    "name": "secondTriangle",
+    "prime": "1000033",
+    "kind": "squaredMatrix",
+    "entries": 108,
+    "det": 602544
+  }
+]
