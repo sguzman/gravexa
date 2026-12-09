@@ -4,14 +4,14 @@ Execute in order of dependencies, prioritizing C01. Parallel work is permissible
 
 | Campaign | Milestones / acceptance gates | State |
 |---|---|---|
-| C00 Foundations | M00 problem, domain, claims, implementation policy, roadmap and resumable state committed; M01 literature audit with primary citations and precise theorem hypotheses | M00 bootstrap; M01 pending |
-| C01 Explicit Taylor coefficients (primary) | M02 derive finite recurrence; M03 independently validate low orders and Rust implementation on exact/special cases; M04 finite nonrecursive expression for general coefficient with indexing and proof; M05 simplify via rooted trees, partitions, graph symmetries and factorization, quantify expression growth | active |
-| C02 Symmetries and reduction | M06 center-of-mass, Jacobi coordinates, scaling and permutation covariance; M07 coefficient conservation identities and reduced recurrence | queued |
+| C00 Foundations | M00 problem, domain, claims, implementation policy, roadmap and resumable state committed; M01 literature audit with primary citations and precise theorem hypotheses | M00 complete; M01 focused audit in progress |
+| C01 Explicit Taylor coefficients (primary) | M02 derive finite recurrence; M03 independently validate low orders and Rust implementation on exact/special cases; M04 finite nonrecursive expression for general coefficient with indexing and proof; M05 simplify via rooted trees, partitions, graph symmetries and factorization, quantify expression growth | M02–M05 derived; compiled QA passed |
+| C02 Symmetries and reduction | M06 center-of-mass, Jacobi coordinates, scaling and permutation covariance; M07 coefficient conservation identities and reduced recurrence | Initial investigation complete; follow-ups tracked in STATE |
 | C03 Analyticity and singularities | M08 prove explicit local convergence lower bound; M09 map complex-time singularities with controlled experiments; M10 collision regularization, compare ordinary and regularized time | queued |
 | C04 Resummation and representations | M11 compare Padé, conformal maps and analytic continuation on declared benchmark suite; M12 investigate special-function families and prove or rule out specific ansätze | queued |
 | C05 Operator algebra | M13 derive Lie/B-series and commutator structure; M14 test reductions, finite-dimensional closure hypotheses and compare explicit coefficient formulas | queued |
-| C06 Exact families and numerical reference | M15 independent high-precision integrator and invariant/error suite; M16 Euler/Lagrange and figure-eight benchmarks (distinguish exact vs approximate initial conditions); M17 generalization and reproducibility | queued; M15 supports C01/C03 |
-| C07 Formal mathematics | M18 choose proven, stable lemmas from C01/C02/C03; M19 formalize with Lean/mathlib, no sorry in claimed results; M20 independently check assumptions and theorem statements | gated on promising results |
+| C06 Exact families and numerical reference | M15 independent high-precision integrator and invariant/error suite; M16 Euler/Lagrange and figure-eight benchmarks (distinguish exact vs approximate initial conditions); M17 generalization and reproducibility | M15–M17 initial gates passed |
+| C07 Formal mathematics | M18 choose proven, stable lemmas from C01/C02/C03; M19 formalize with Lean/mathlib, no sorry in claimed results; M20 independently check assumptions and theorem statements | M18 target selection active; M19–M20 pending |
 | C08 Synthesis | M21 compare against literature, record genuinely new results or negative findings; M22 prepare paper-quality proofs and experiments; M23 evaluate general analytical representation against agreed closed-form criteria | queued |
 
 ## Closed-form ladder

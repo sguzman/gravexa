@@ -5,12 +5,12 @@
 | K01 | Collision-free initial data admit a unique local analytic solution | Standard analytic ODE theorem; precise reference pending |
 | K02 | The triangular recurrence in coefficients.md follows from the Newton equations | Derived on paper; independent review pending |
 | K03 | Finite binomial/composition formula for inverse-distance coefficients | Derived by generalized binomial theorem; not novel; test pending |
-| K04 | Mass-weighted trajectory coefficients vanish beyond degree one | Derived from pair force cancellation; implementation test pending |
+| K04 | Mass-weighted trajectory coefficients vanish beyond degree one | Derived from pair force cancellation; compiled tests passed |
 | H01 | Pair labels and rooted-tree/partition combinatorics may yield useful explicit nonrecursive trajectory formulas | Hypothesis, not a result |
 | H02 | Resummation or special functions may produce useful representations | Hypothesis, not a result |
 
 | K05 | Increasing-tree finite coefficient formula and explicit gravity derivatives | Derived; JS comparison through degree 7; standard elementary differential framework |
-| K06 | Shape multiplicity and second-order support pruning | Derived; JS counts through 12 and pruning through 9; Rust execution pending |
+| K06 | Shape multiplicity and second-order support pruning | Derived; JS counts through 12 and pruning through 9; compiled tests passed |
 | K07 | Formal Euler product for position-admissible shape counts | Derived; exact integer computation through degree 30 |
 | K08 | Edge-space gravity equation and rank-two interaction matrix | Derived; JS comparison through degree 19; no novelty claimed |
 

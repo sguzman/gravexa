@@ -11,3 +11,6 @@ Run 48426673977 at 283b049: all 25 Rust tests passed (2+3+1+2+1+2+1+2+3+2+6). Fo
 
 ## Second hosted QA run
 48430708552: Rust formatting, compilation, all tests, strict clippy and Nix lock stability passed. Experiment replay 10/11. Force-gradient passed scoped tolerance. Resummation only two reported differences: /2/out/1/minQ actual 0.0005874770858318445 vs 0.0005874768377336359; /2/out/3/minQ actual 0.0008282895720859162 vs 0.0008282913380519563. Absolute differences ~2.48e-10 and ~1.77e-9. Sampled minimum denominator magnitude is a floating diagnostic, not a certified lower bound. Introduce 3e-9 absolute tolerance only for minQ fields of the two binary64-only comparisons; preserve other tolerances, exact integer and categorical fields, all exact datasets, and original data. This is a post-observation reproducibility tolerance, not an accuracy guarantee or proof of the cause. Fresh CI pending.
+
+## Third hosted run
+48431629266 at bce2053 completed with success across all three jobs, including scoped binary64 tolerance, exact replay, Rust fmt/tests/clippy and Nix lock stability. M17 automated acceptance gate passed. Nix shell realization itself not tested.
