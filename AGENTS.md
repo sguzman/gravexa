@@ -1,0 +1,5 @@
+# Research execution
+
+Read STATE.md and ROADMAP.md before changing anything. Continue the first unfinished gate, record results and commit durable state. Preserve existing work and license. Prefer Rust and Nix using the pinned nix-pilot ecosystem; no global installs. Lean is conditional on meaningful stable results. Avoid unnecessary new dependencies.
+
+Every experiment has a statement, hypotheses, method, exact commands, fixtures, tolerances, expected outcomes, actual evidence and limitations. Distinguish derivation, conjecture, numerical observation, literature result and formally verified theorem. Never invent citations or runs. Use an independent implementation or analytical fixture rather than self-comparison. Record negative results, not only successes. Do not claim universal closed form from a formal operator expression or generic local Taylor recurrence. Stop at a gate when evidence is insufficient; update STATE and claim ledger. Do not contact researchers or publish externally without separate authorization.

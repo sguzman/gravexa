@@ -1,0 +1,13 @@
+# Claim ledger
+
+| ID | Statement | Classification / evidence |
+|---|---|---|
+| K01 | Collision-free initial data admit a unique local analytic solution | Standard analytic ODE theorem; precise reference pending |
+| K02 | The triangular recurrence in coefficients.md follows from the Newton equations | Derived on paper; independent review pending |
+| K03 | Finite binomial/composition formula for inverse-distance coefficients | Derived by generalized binomial theorem; not novel; test pending |
+| K04 | Mass-weighted trajectory coefficients vanish beyond degree one | Derived from pair force cancellation; implementation test pending |
+| H01 | Pair labels and rooted-tree/partition combinatorics may yield useful explicit nonrecursive trajectory formulas | Hypothesis, not a result |
+| H02 | Resummation or special functions may produce useful representations | Hypothesis, not a result |
+
+## Literature audit queue (M01)
+Verify primary sources and exact hypotheses for Bruns' algebraic integrals, Poincare's nonintegrability, Sundman's 1912 series and regularized time, modern differential Galois obstructions, Taylor integrators, B-series and elementary differentials, complex-time singularities, and central configurations. Record exact bibliographic details, links, theorem statements and distinctions from the project. No unverified bibliographic citations are asserted here.
