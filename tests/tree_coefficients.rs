@@ -145,3 +145,50 @@ fn compressed_tree_coefficients() {
         }
     }
 }
+
+fn support(t: &Tree) -> (bool, bool) {
+    let p = t.children.is_empty()
+        || (t.children.len() == 1 && support(&t.children[0]).1);
+    let v = t.children.iter().all(|c| support(c).0);
+    (p, v)
+}
+
+#[test]
+fn structural_support_counts() {
+    let positions = [1, 1, 1, 2, 3, 6, 10, 20, 36, 72, 137, 275];
+    let velocities = [1, 1, 2, 3, 6, 10, 20, 36, 72, 137, 275, 541];
+    for (n, ts) in shapes(12).iter().enumerate().skip(1) {
+        assert_eq!(ts.iter().filter(|t| support(t).0).count(), positions[n - 1]);
+        assert_eq!(ts.iter().filter(|t| support(t).1).count(), velocities[n - 1]);
+    }
+}
+
+#[test]
+fn structural_pruning_preserves_coefficients() {
+    let g = 0.7;
+    let m = [1.2, 2.3, 0.8];
+    let p = [[1.0, 2.0, -1.0], [-2.0, 0.4, 0.7], [0.3, -1.1, 2.0]];
+    let v = [[0.3, -0.2, 0.1], [-0.1, 0.4, -0.3], [0.2, 0.1, 0.5]];
+    let a = coefficients(g, m, p, v, 8).unwrap();
+    for (n, ts) in shapes(8).iter().enumerate().skip(1) {
+        let mut total = [0.0; 9];
+        for t in ts {
+            let (pos, vel) = support(t);
+            let value = evaluate(t, g, m, p, v);
+            if !pos {
+                assert!(value[..9].iter().all(|x| *x == 0.0));
+            }
+            if !vel {
+                assert!(value[9..].iter().all(|x| *x == 0.0));
+            }
+            if pos {
+                for (x, y) in total.iter_mut().zip(value) {
+                    *x += y / (t.gamma * t.sigma) as f64;
+                }
+            }
+        }
+        for (x, y) in total.iter().zip(a[n].iter().flatten()) {
+            assert!((x - y).abs() < 1e-14, "degree {n}");
+        }
+    }
+}
