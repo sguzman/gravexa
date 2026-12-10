@@ -21,3 +21,5 @@
 
 ## Literature audit queue (M01)
 Verify primary sources and exact hypotheses for Bruns' algebraic integrals, Poincare's nonintegrability, Sundman's 1912 series and regularized time, modern differential Galois obstructions, Taylor integrators, B-series and elementary differentials, complex-time singularities, and central configurations. Record exact bibliographic details, links, theorem statements and distinctions from the project. No unverified bibliographic citations are asserted here.
+
+| K12 | Seven algebraic support lemmas in Gravexa/Algebra.lean | Lean build, leanchecker and axiom audit passed in run 48439787143; analytic implications not formalized |

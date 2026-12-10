@@ -6,5 +6,5 @@
 - M12 sharp generic uniform scalar differential orders 11/9, exact computational certificates independently verified; elimination formulated, not expanded; independent analytical review pending.
 - M13–M16 initial investigations complete. M17 hosted CI 48431629266 at bce2053 passed all jobs; shell realization not tested.
 - M01 first focused audit persisted, broader priority and primary-source review pending.
-- M18 selection complete for first tranche; M19 active: pinned Lean 4.35.0/mathlib 56a0058 aligned with nix-pilot, root Lake project and seven candidate algebraic lemmas, CI build/leanchecker/axiom checks added. First Lean run 48435222560 failed before compilation due to missing Lake manifest; Rust/research QA passed. Added root manifest reconstructed from pinned mathlib upstream lock, pending Lake verification. See research/formalization.md.
-- Next inspect actual Lean CI and fix proofs, capture manifest, then exact modular certificates. No general closed form or novelty claimed. Human action none now.
+- M18 selection complete; M19 active: seven algebraic Lean lemmas verified by CI 48439787143, standard axioms only. Added twelve literal modular minor matrices and explicit inverse witnesses, independently checked in JS; Lean nonzero determinant proofs pending build. See research/formalization.md.
+- Next inspect certificate Lean CI, repair actual errors; formalize provenance of matrices via polynomial lift if feasible, then M20 scope audit. No general closed form or novelty claimed. Human action none now.

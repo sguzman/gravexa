@@ -25,5 +25,6 @@ jobs:
             exit 1
           fi
           lake env lean Gravexa/Algebra.lean | tee axiom-report.txt
+          lake env lean Gravexa/JetCertificates.lean | tee -a axiom-report.txt
           ! grep -E 'sorryAx|Lean.ofReduceBool' axiom-report.txt
           cat lake-manifest.json
