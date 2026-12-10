@@ -6,6 +6,10 @@ Analytical research into the Newtonian three-body problem, with power-series coe
 
 Start with [roadmap](ROADMAP.md), [current state](STATE.md), [mathematical specification](research/coefficients.md), and [claim ledger](research/claims.md). See [AGENTS.md](AGENTS.md) for research and handoff rules.
 
+## Research results
+
+[Research manuscript: sharp scalar differential orders](research/sharp-scalar-order-manuscript.md) · [Consolidated research package](research/synthesis.md). The manuscript presents a computationally supported draft theorem, not a general closed form or complete formal proof.
+
 ## Reproduce
 
 On x86_64 Linux with Nix flakes enabled:

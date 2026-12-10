@@ -28,3 +28,5 @@ Verify primary sources and exact hypotheses for Bruns' algebraic integrals, Poin
 See literature-audit.md for completed first pass and open priority checks. See formal-scope-audit.md for M20 statement boundaries.
 
 M21 update: general rank methodology, specialized power-series observability, and second-order tree pruning have established precedents. K11 remains an application-specific candidate theorem; no novelty assertion. See contribution-assessment.md.
+
+M22 update: consolidated K09/K11 manuscript and draft local reconstruction corollary in sharp-scalar-order-manuscript.md; exact independent verifier rerun matched stored output. No new independent analytic or priority review. See synthesis.md.
