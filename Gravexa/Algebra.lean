@@ -1,6 +1,5 @@
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Omega
 import Mathlib.Data.Real.Basic
 
 /-! Algebraic lemmas only: no analytic trajectory existence or minimal-order claims. -/
@@ -50,7 +49,7 @@ theorem homothetic_bracket_step (lam c x : R) (k : ℕ) :
     -(x^2) * ((-lam * 2 * x) * (c * x^(k+1)) +
       (-lam * x^2) * (c * ((k : R)+1) * x^k)) =
       lam * ((k : R)+3) * c * x^(k+4) := by
-  rw [show k+4 = (k+1)+3 by omega, pow_add x (k+1) 3]
+  rw [show k+4 = k+1+1+1+1 by omega]
   simp only [pow_succ]
   ring
 
