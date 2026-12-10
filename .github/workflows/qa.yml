@@ -31,6 +31,7 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/reproduce.mjs
+      - run: node scripts/verify-lean-certificate-handoff.mjs
   nix-lock:
     runs-on: ubuntu-latest
     steps:

@@ -44,7 +44,7 @@ theorem minor_1000003_triangle_coordinate_det_ne_zero : minor_1000003_triangle_c
   intro h
   have hd := congrArg Matrix.det minor_1000003_triangle_coordinate_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000003) ≠ 1 by decide) hd
 
 def minor_1000003_triangle_squared : Matrix (Fin 9) (Fin 9) (ZMod 1000003) :=
   !![6, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -78,7 +78,7 @@ theorem minor_1000003_triangle_squared_det_ne_zero : minor_1000003_triangle_squa
   intro h
   have hd := congrArg Matrix.det minor_1000003_triangle_squared_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000003) ≠ 1 by decide) hd
 
 def minor_1000003_equalMassTriangle_coordinate : Matrix (Fin 11) (Fin 11) (ZMod 1000003) :=
   !![1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -116,7 +116,7 @@ theorem minor_1000003_equalMassTriangle_coordinate_det_ne_zero : minor_1000003_e
   intro h
   have hd := congrArg Matrix.det minor_1000003_equalMassTriangle_coordinate_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000003) ≠ 1 by decide) hd
 
 def minor_1000003_equalMassTriangle_squared : Matrix (Fin 9) (Fin 9) (ZMod 1000003) :=
   !![6, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -150,7 +150,7 @@ theorem minor_1000003_equalMassTriangle_squared_det_ne_zero : minor_1000003_equa
   intro h
   have hd := congrArg Matrix.det minor_1000003_equalMassTriangle_squared_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000003) ≠ 1 by decide) hd
 
 def minor_1000003_secondTriangle_coordinate : Matrix (Fin 11) (Fin 11) (ZMod 1000003) :=
   !![1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -188,7 +188,7 @@ theorem minor_1000003_secondTriangle_coordinate_det_ne_zero : minor_1000003_seco
   intro h
   have hd := congrArg Matrix.det minor_1000003_secondTriangle_coordinate_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000003) ≠ 1 by decide) hd
 
 def minor_1000003_secondTriangle_squared : Matrix (Fin 9) (Fin 9) (ZMod 1000003) :=
   !![10, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -222,7 +222,7 @@ theorem minor_1000003_secondTriangle_squared_det_ne_zero : minor_1000003_secondT
   intro h
   have hd := congrArg Matrix.det minor_1000003_secondTriangle_squared_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000003) ≠ 1 by decide) hd
 
 def minor_1000033_triangle_coordinate : Matrix (Fin 11) (Fin 11) (ZMod 1000033) :=
   !![1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -260,7 +260,7 @@ theorem minor_1000033_triangle_coordinate_det_ne_zero : minor_1000033_triangle_c
   intro h
   have hd := congrArg Matrix.det minor_1000033_triangle_coordinate_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000033) ≠ 1 by decide) hd
 
 def minor_1000033_triangle_squared : Matrix (Fin 9) (Fin 9) (ZMod 1000033) :=
   !![6, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -294,7 +294,7 @@ theorem minor_1000033_triangle_squared_det_ne_zero : minor_1000033_triangle_squa
   intro h
   have hd := congrArg Matrix.det minor_1000033_triangle_squared_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000033) ≠ 1 by decide) hd
 
 def minor_1000033_equalMassTriangle_coordinate : Matrix (Fin 11) (Fin 11) (ZMod 1000033) :=
   !![1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -332,7 +332,7 @@ theorem minor_1000033_equalMassTriangle_coordinate_det_ne_zero : minor_1000033_e
   intro h
   have hd := congrArg Matrix.det minor_1000033_equalMassTriangle_coordinate_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000033) ≠ 1 by decide) hd
 
 def minor_1000033_equalMassTriangle_squared : Matrix (Fin 9) (Fin 9) (ZMod 1000033) :=
   !![6, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -366,7 +366,7 @@ theorem minor_1000033_equalMassTriangle_squared_det_ne_zero : minor_1000033_equa
   intro h
   have hd := congrArg Matrix.det minor_1000033_equalMassTriangle_squared_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000033) ≠ 1 by decide) hd
 
 def minor_1000033_secondTriangle_coordinate : Matrix (Fin 11) (Fin 11) (ZMod 1000033) :=
   !![1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -404,7 +404,7 @@ theorem minor_1000033_secondTriangle_coordinate_det_ne_zero : minor_1000033_seco
   intro h
   have hd := congrArg Matrix.det minor_1000033_secondTriangle_coordinate_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000033) ≠ 1 by decide) hd
 
 def minor_1000033_secondTriangle_squared : Matrix (Fin 9) (Fin 9) (ZMod 1000033) :=
   !![10, 0, 0, 0, 0, 0, 0, 0, 0;
@@ -438,7 +438,7 @@ theorem minor_1000033_secondTriangle_squared_det_ne_zero : minor_1000033_secondT
   intro h
   have hd := congrArg Matrix.det minor_1000033_secondTriangle_squared_right_inverse
   rw [Matrix.det_mul, Matrix.det_one, h, zero_mul] at hd
-  exact zero_ne_one hd
+  exact (show (0 : ZMod 1000033) ≠ 1 by decide) hd
 
 end Gravexa
 
