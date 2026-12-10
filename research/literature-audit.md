@@ -22,3 +22,6 @@ Search terms: Sundman series nonzero angular momentum; Bruns algebraic integrals
 
 ## M18 candidate selection
 Prioritize formalizing algebraic identities and exact finite certificates before expensive analytic and differential-algebra infrastructure. Stage A: constraint derivative factorization (polynomial ring), pair force cancellation and mass-weighted sum, grading/commutator recurrence on homothetic scalar functions. Stage B: exact modular nonzero minors using executable Lean computation with an independently generated matrix and proof linking recurrence to entries; finite determinant check alone does not prove the full jet theorem. Stage C: analytic invariant-field upper bounds and submersion argument only after proof review and library feasibility. No Lean theorem claimed compiled yet. Avoid formalizing tentative singularities or empirical convergence. No external contact or publication.
+
+## M21 follow-up
+See [contribution assessment](contribution-assessment.md) for the additional primary-source/abstract checks and established Nyström, algebraic observability and differential elimination precedents. Bounded comparison complete; no priority determination. Original Bruns/Poincare proofs and detailed complex-time/typed-tree prior art still not fully reviewed.

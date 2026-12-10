@@ -26,3 +26,5 @@
 Verify primary sources and exact hypotheses for Bruns' algebraic integrals, Poincare's nonintegrability, Sundman's 1912 series and regularized time, modern differential Galois obstructions, Taylor integrators, B-series and elementary differentials, complex-time singularities, and central configurations. Record exact bibliographic details, links, theorem statements and distinctions from the project. No unverified bibliographic citations are asserted here.
 
 See literature-audit.md for completed first pass and open priority checks. See formal-scope-audit.md for M20 statement boundaries.
+
+M21 update: general rank methodology, specialized power-series observability, and second-order tree pruning have established precedents. K11 remains an application-specific candidate theorem; no novelty assertion. See contribution-assessment.md.
