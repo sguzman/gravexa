@@ -18,10 +18,11 @@
 | K10 | Bounded autonomous nonlinear jet-polynomial ansätze excluded for two rational fixtures | Exact modular full-rank computation; independent implementation pending |
 
 | K11 | The uniform autonomous differential order bounds 11 and 9 are sharp for mass tuples (1,2,3) and (1,1,1), G=1; also for generic positive masses | Draft proof via exact modular nonzero Jacobian minors; all 12 determinants and 1440 entries independently verified using rational polynomial lifting; analytic review pending |
+| K12 | Seven algebraic support lemmas in Gravexa/Algebra.lean | Lean build, leanchecker and axiom audit passed in run 48439787143; analytic implications not formalized |
+| K13 | Twelve selected literal modular Jacobian minors have nonzero determinants | Lean build, leanchecker and axiom checks passed in run 48450041504; exact JS handoff from independent recurrence data passed research QA 48450041284; full analytic provenance not machine verified |
+| K14 | Five scalar calculus lemmas for the lifted force and inverse-distance variation | Lean build, leanchecker and axiom checks passed in run 48451283716; global constraint assumption in inverse_distance_derivative, no full trajectory theorem |
 
 ## Literature audit queue (M01)
 Verify primary sources and exact hypotheses for Bruns' algebraic integrals, Poincare's nonintegrability, Sundman's 1912 series and regularized time, modern differential Galois obstructions, Taylor integrators, B-series and elementary differentials, complex-time singularities, and central configurations. Record exact bibliographic details, links, theorem statements and distinctions from the project. No unverified bibliographic citations are asserted here.
 
-| K12 | Seven algebraic support lemmas in Gravexa/Algebra.lean | Lean build, leanchecker and axiom audit passed in run 48439787143; analytic implications not formalized |
-
-| K13 | Twelve selected literal modular Jacobian minors have nonzero determinants | Lean build, leanchecker and axiom checks passed in run 48450041504; exact JS handoff from independent recurrence data passed research QA 48450041284; full analytic provenance not machine verified |
+See literature-audit.md for completed first pass and open priority checks. See formal-scope-audit.md for M20 statement boundaries.
