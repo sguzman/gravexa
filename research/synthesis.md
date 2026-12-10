@@ -17,3 +17,6 @@ The primary manuscript is [Sharp uniform scalar differential orders in spatial N
 ## Preparation audit
 
 Re-executed the exact rational verifier core fetched from scripts/verify-jet-rank.mjs with the committed jet-rank.json input. Output equals jet-rank-independent.json byte-for-value after JSON serialization: 12 certificates, 1440 matrix entries. The latest hosted formal/research workflows at 6a4d906 both succeeded. The manuscript uses the real transverse Gram argument to avoid introducing a complex rotation chart; it states the rational localization explicitly and distinguishes polynomial order from degree and reconstruction from a global inverse. The manuscript is Markdown, not a typeset PDF; no independent peer review or external priority check completed during this turn. The overall contribution assessment remains provisional. Next M23 evaluate the original closed-form ladder against the completed package and identify unfulfilled goals without pretending a general solution.
+
+## Campaign close
+M23 final ladder evaluation: [final-assessment.md](final-assessment.md). The initial campaign is closed; the full general closed-form objective remains unresolved.
